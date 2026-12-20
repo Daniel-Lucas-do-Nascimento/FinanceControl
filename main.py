@@ -1,5 +1,5 @@
-from utills import utills
-utills('FinanceControl')
+from utilidades.utills import titulo
+titulo('FinanceControl')
 print('''[1] Cadastrar Despesa
 [2] Cadastrar Receitas
 [3] Listar Movimentações
